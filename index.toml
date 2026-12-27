@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "instalar-mods.bat"
-hash = "dddd97681dd39c7a36f7583bfbd5abe335466e2b490a8ed8d95305e5b7cb30db"
-
-[[files]]
 file = "mods/alexs-mobs-continued.pw.toml"
 hash = "c7fc68946b3f81f8e002024efea49a08b243665637e0c0313e02e399c5366a53"
 metafile = true
@@ -21,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
-hash = "a4931e5abbec081a08ab3a1d69b2d470596b6361d707a7756f6ad34c0f21f81e"
+hash = "97b081b248aa6b5da77afed2108a7b8ca3753efd59b66bfbc0396a911fe53a1f"
 metafile = true
 
 [[files]]
