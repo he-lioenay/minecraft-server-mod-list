@@ -1,0 +1,13 @@
+name = "Server-1.21.1"
+author = "Elio"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d15df3728ea466e68f8b0d756ec88eee9c26e518d9b002972b18dc90a4b9192c"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

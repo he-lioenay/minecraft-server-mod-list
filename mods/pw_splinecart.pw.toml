@@ -1,0 +1,13 @@
+name = "peterwolf's Splinecart"
+filename = "splinecart-neoforge-1.21.1-0.5.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8k5WFoGm/versions/ZnGhn5oB/splinecart-neoforge-1.21.1-0.5.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "7b2830e6d7539dd8318ad6fdb094a56daca27bb8ec00d8f79ccadcf1c416ef9a4a8c1dd3f7614afd7f6c7ca6c214d233cdc76e8e5e5f99a52d5c6dd04748dba0"
+
+[update]
+[update.modrinth]
+mod-id = "8k5WFoGm"
+version = "ZnGhn5oB"
