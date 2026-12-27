@@ -51,6 +51,11 @@ hash = "6510577a3f287e952ca1c3fde030cfbb8aac0dbfe0feaa24c6ef9b163fca8472"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
+metafile = true
+
+[[files]]
 file = "mods/do-a-barrel-roll.pw.toml"
 hash = "fe88386ca7a7c34be094f10e3a012810cec23f21b580dbc1c908cf95a17bf6f8"
 metafile = true
