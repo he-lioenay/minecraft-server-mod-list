@@ -26,6 +26,11 @@ hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
+file = "mods/cat-miner-java.pw.toml"
+hash = "f85a980354056de9f7dacd5b12724033fa5fa98ad99f8e7092d342e57421333d"
+metafile = true
+
+[[files]]
 file = "mods/clumps.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
@@ -158,6 +163,11 @@ metafile = true
 [[files]]
 file = "mods/pw_splinecart.pw.toml"
 hash = "3d108002775b478ea3463e810db259422d3d36988f4c98e8407068814b3702df"
+metafile = true
+
+[[files]]
+file = "mods/skinrestorer.pw.toml"
+hash = "2372d0016f2528eefbebf06878ee671779d3c684363c7b3d7c85ac1c2c1a1b4e"
 metafile = true
 
 [[files]]
