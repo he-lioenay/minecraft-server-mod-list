@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
-hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+hash = "a6c72ca60e522692dae4cef8d5617b8104459daab8317c608d44c6412f708f75"
 metafile = true
 
 [[files]]
@@ -38,6 +38,16 @@ metafile = true
 [[files]]
 file = "mods/codxlib.pw.toml"
 hash = "10c5766cfee693bb3843ecd60334400b239b961c24fd4b9db60aceca272e3e17"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
+metafile = true
+
+[[files]]
+file = "mods/continuity-neoforged.pw.toml"
+hash = "ef1fb3783dcaed0e9abfd7452554fc62eeceadc5917fe6961cbffdd8f4ed8fde"
 metafile = true
 
 [[files]]
@@ -96,6 +106,11 @@ hash = "ea02cb00a0207d17d2c91d4d4286330c380c141a635bcef93bbd6b6424d63760"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "e0c0943a6a711cc6877a42961e7280bae20e38f0e52c1dfadca99861265b0e81"
 metafile = true
@@ -126,8 +141,18 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
+metafile = true
+
+[[files]]
 file = "mods/inventory-sorter.pw.toml"
 hash = "01d2dc33988b6daf0fad9a63b7474832d3876455d1119d6c6e1dde9d203ad718"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
@@ -143,6 +168,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "51e129832b04acd57da470fc41725bad5e101b6a6b1d4901fd8ea7a92b14e13d"
 metafile = true
 
 [[files]]
@@ -172,7 +202,7 @@ metafile = true
 
 [[files]]
 file = "mods/prickle.pw.toml"
-hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
+hash = "98341e9765f45c38727a53e93600dbc25c678cf740a4a398e723fb07d5f49fcc"
 metafile = true
 
 [[files]]

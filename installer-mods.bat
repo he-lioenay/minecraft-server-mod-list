@@ -61,6 +61,7 @@ call :add_mr elevatormod
 call :add_mr do-a-barrel-roll
 call :add_mr pw_splinecart
 call :add_mr enchantment-descriptions
+call :add_mr continuity-neoforged
 
 :: --- RENDIMIENTO Y OPTIMIZACION ---
 call :add_mr clumps
@@ -68,7 +69,12 @@ call :add_mr ferrite-core
 call :add_mr modernfix
 call :add_mr sodium
 call :add_mr distanthorizons
+call :add_mr lithium
+call :add_mr immediatelyfast
+call :add_mr entityculling
 call :add_mr skinrestorer
+call :add_mr iris
+call :add_mr colorwheel
 
 echo.
 echo ==========================================
