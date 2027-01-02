@@ -1,0 +1,20 @@
+# Binarios y ejecutables locales (packwiz y bootstrap)
+*.exe
+*.jar
+# Nota: si algún día metes un mod .jar a mano dentro de mods/, cambia *.jar por /*.jar
+
+# Scripts y notas locales
+*.sh
+*.md
+# Si más adelante quieres subir un README.md, descomenta la siguiente línea:
+# !README.md
+
+# Exportaciones temporales de packwiz
+*.mrpack
+*.zip
+
+# Archivos del sistema y editor
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

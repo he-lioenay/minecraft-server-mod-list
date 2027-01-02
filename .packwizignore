@@ -1,0 +1,6 @@
+*.bat
+*.sh
+*.md
+*.jar
+.gitignore
+docker-compose.yml
