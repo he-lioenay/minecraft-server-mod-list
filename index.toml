@@ -202,7 +202,7 @@ metafile = true
 
 [[files]]
 file = "mods/prickle.pw.toml"
-hash = "98341e9765f45c38727a53e93600dbc25c678cf740a4a398e723fb07d5f49fcc"
+hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
 
 [[files]]
