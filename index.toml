@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
-hash = "a6c72ca60e522692dae4cef8d5617b8104459daab8317c608d44c6412f708f75"
+hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
 
 [[files]]
